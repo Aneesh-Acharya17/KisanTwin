@@ -1,0 +1,318 @@
+export const TEAM_INFO = {
+  projectTitle: 'KisanTwin: A Zero-Hardware Virtual Farm Companion and Community Pest Radar Powered by Vernacular Voice',
+  shortTitle: 'KisanTwin',
+  teamName: 'CODEVERSE',
+  members: ['Aneesh Acharya', 'Tripthi H Padmashali'],
+  college: 'Shri Madhwa Vadiraja Institute of Technology and Management, Bantakal, Udupi',
+  topic: 'Bharat Innovates – Technology for Developing Affordable and Scalable Solutions for Agriculture',
+}
+
+export const PROBLEM_CARDS = [
+  {
+    id: 'challenge',
+    tag: '86% Small & Marginal',
+    title: 'Climate Volatility & Disease Speed',
+    description:
+      'Nearly 86% of Indian agricultural landholdings are small or marginal, and farmers face erratic monsoons, sudden heatwaves, and fast-moving crop diseases.',
+  },
+  {
+    id: 'hardware',
+    tag: 'High CapEx Barrier',
+    title: 'Hardware & Maintenance Costs',
+    description:
+      'Soil probes, automated weather stations, and drones require capital investment, calibration, and field maintenance that small farms cannot afford.',
+  },
+  {
+    id: 'reactive',
+    tag: 'Too Late for Neighbours',
+    title: 'Reactive Disease Management',
+    description:
+      'Many apps diagnose illness only after visible leaf symptoms appear, while neighbouring farms remain unaware of incoming wind-borne fungal spores and pest outbreaks.',
+  },
+  {
+    id: 'barriers',
+    tag: 'Digital Divide',
+    title: 'Language & Digital Barriers',
+    description:
+      'Technical dashboards, agronomic charts, English-heavy interfaces, and standalone apps are difficult for farmers who prefer speaking in their regional language.',
+  },
+]
+
+export const METHODOLOGY_STEPS = [
+  {
+    step: 1,
+    tabId: 'onboarding',
+    title: 'Farm GPS Onboarding',
+    shortDesc: 'Registers the farm location and connects the farmer through a voice channel.',
+    inputs: 'GPS Coordinates, Crop Type, Voice Channel (WhatsApp / Phone Call), Regional Language',
+    output: 'Zero-hardware virtual farm twin created in < 60 seconds',
+  },
+  {
+    step: 2,
+    tabId: 'water',
+    title: 'Daily Water-Balance Model',
+    shortDesc: 'Combines Sentinel-2 vegetation, evapotranspiration, rainfall and temperature.',
+    inputs: 'Sentinel-2 NDVI, Evapotranspiration (ET₀), Rainfall Forecast, Ambient Temperature',
+    output: 'Daily root-zone water balance & fertilizer wash-off prevention alerts',
+  },
+  {
+    step: 3,
+    tabId: 'radar',
+    title: 'Wind & Humidity Risk Mapping',
+    shortDesc: 'A farmer symptom report triggers a directional fungal-spore risk plume.',
+    inputs: 'Early Symptom Voice Report, Live Wind Vector (Speed + Bearing), Humidity Threshold',
+    output: '48–72 hour early warning to registered downwind farms before visible damage',
+  },
+  {
+    step: 4,
+    tabId: 'voice',
+    title: 'Voice Guidance & Mandi Check',
+    shortDesc: 'Sends regional-language audio through WhatsApp or a standard phone call.',
+    inputs: 'Kannada / Hindi / Marathi / Tamil Voice Synthesis + Local Mandi Modal Prices',
+    output: 'Financially viable, spoken action plan without dashboards or typing',
+  },
+]
+
+export const CORE_COMPONENTS = [
+  {
+    component: 'Root-Zone Water Tracker',
+    method: 'GPS location, Sentinel-2 vegetation, evapotranspiration, rainfall and temperature',
+    output: 'Daily soil water balance and irrigation scheduling',
+  },
+  {
+    component: 'Community Pest Radar',
+    method: 'Farmer symptom report, live wind vectors and fungal-spore humidity thresholds',
+    output: 'Directional risk plume and 48–72 hour downwind alerts',
+  },
+  {
+    component: 'Vernacular Voice Companion',
+    method: 'WhatsApp voice notes or standard phone calls in Kannada, Hindi, Marathi and Tamil',
+    output: 'Clear, practical spoken guidance without dashboards',
+  },
+  {
+    component: 'Mandi Price Check',
+    method: 'Live local mandi prices considered alongside the recommended action',
+    output: 'Advice checked for financial viability',
+  },
+]
+
+export const KEY_DIFFERENTIATORS = [
+  {
+    focus: 'Hardware',
+    approach: 'Uses satellite and weather information instead of physical soil sensors',
+    matters: 'Removes on-farm hardware and maintenance costs',
+  },
+  {
+    focus: 'Disease Response',
+    approach: 'Combines a farmer symptom report with wind vectors and humidity thresholds',
+    matters: 'Alerts registered downwind farms 48–72 hours before visible damage',
+  },
+  {
+    focus: 'Accessibility',
+    approach: 'WhatsApp voice notes or phone calls in four regional languages',
+    matters: 'Avoids complex dashboards, typing and heavy app use',
+  },
+  {
+    focus: 'Decision Support',
+    approach: 'Checks local mandi prices when providing guidance',
+    matters: 'Helps keep recommended actions financially viable',
+  },
+]
+
+export const STAKEHOLDERS = [
+  {
+    id: 'farmers',
+    label: 'Small & Marginal Farmers',
+    headline: 'Zero-hardware field intelligence & 20–30% water/spray savings',
+    benefits: [
+      '₹0 hardware investment, zero sensor calibration, and zero field maintenance.',
+      'Daily root-zone irrigation guidance prevents both moisture stress and pre-rain fertilizer wash-off.',
+      '48–72 hour community fungal-spore alerts shift crop care from panic spraying to targeted prevention.',
+      'Delivered in Kannada, Hindi, Marathi, or Tamil via WhatsApp voice notes or regular phone calls.',
+    ],
+  },
+  {
+    id: 'fpos',
+    label: 'Farmer Producer Organizations (FPOs)',
+    headline: 'Village-level heat maps for proactive advisories & bulk input procurement',
+    benefits: [
+      'Aggregated village-level heat map highlighting crop water stress and emerging pest hotspots.',
+      'Enables FPOs to bulk-procure targeted bio-fungicides or inputs before an outbreak spreads.',
+      'Coordinates community-wide preventive action across dozens of smallholder plots simultaneously.',
+    ],
+  },
+  {
+    id: 'extension',
+    label: 'Agricultural Extension Teams',
+    headline: 'Precision deployment of field officers where stress is highest',
+    benefits: [
+      'Clearer geospatial visibility of local crop stress and wind-borne pest trajectories.',
+      'Allows extension officers to prioritize field visits to high-risk downwind clusters first.',
+      'Captures early voice-reported symptoms from the grassroots without manual surveys.',
+    ],
+  },
+  {
+    id: 'environment',
+    label: 'Rural Environment & Soil Health',
+    headline: 'Reduced agrochemical runoff & stronger climate resilience',
+    benefits: [
+      'Prevents unnecessary chemical spraying and pre-rain fertilizer application.',
+      'Reduces excess agrochemical runoff into village groundwater and surface water bodies.',
+      'Builds grassroots climate resilience against erratic monsoons and sudden heatwaves.',
+    ],
+  },
+  {
+    id: 'insurance',
+    label: 'Financial & Insurance Networks',
+    headline: 'Fewer widespread crop-failure claims through coordinated early action',
+    benefits: [
+      'Earlier, coordinated crop protection minimizes catastrophic harvest losses across rural clusters.',
+      'Lowers widespread crop-failure claims across agricultural insurance networks.',
+      'Provides verifiable satellite + water-balance history for resilient farm advisory underwriting.',
+    ],
+  },
+]
+
+export const FARM_PRESETS = [
+  {
+    id: 'udupi-paddy',
+    name: 'Udupi Coastal Paddy Plot',
+    farmerName: 'Ramesh Shetty',
+    region: 'Bantakal, Udupi (Karnataka)',
+    lat: 13.2356,
+    lon: 74.7889,
+    crop: 'Paddy (Rice)',
+    areaAcres: 1.8,
+    defaultLang: 'kn',
+    ndvi: 0.68,
+    et0: 4.4,
+    rainfall: 18,
+    tempC: 29,
+    prevMoisturePct: 58,
+    windDirDeg: 245,
+    windSpeedKmh: 16,
+    humidityPct: 84,
+    symptom: 'Early Blast Leaf Lesions',
+    mandiName: 'Udupi APMC',
+    mandiPricePerQuintal: 2340,
+    sprayCostPerAcre: 420,
+    expectedProtectedQuintals: 2.6,
+  },
+  {
+    id: 'dharwad-chilli',
+    name: 'Dharwad Red Chilli Holding',
+    farmerName: 'Basavaraj Patil',
+    region: 'Kundgol, Dharwad (Karnataka)',
+    lat: 15.2542,
+    lon: 75.2491,
+    crop: 'Byadgi Chilli',
+    areaAcres: 2.2,
+    defaultLang: 'kn',
+    ndvi: 0.61,
+    et0: 5.6,
+    rainfall: 4,
+    tempC: 32,
+    prevMoisturePct: 44,
+    windDirDeg: 215,
+    windSpeedKmh: 19,
+    humidityPct: 79,
+    symptom: 'Powdery Mildew Patches',
+    mandiName: 'Hubballi–Byadgi Mandi',
+    mandiPricePerQuintal: 14800,
+    sprayCostPerAcre: 650,
+    expectedProtectedQuintals: 0.75,
+  },
+  {
+    id: 'nashik-onion',
+    name: 'Nashik Kharif Onion Plot',
+    farmerName: 'Suresh Jadhav',
+    region: 'Lasalgaon, Nashik (Maharashtra)',
+    lat: 20.1449,
+    lon: 74.2345,
+    crop: 'Red Onion',
+    areaAcres: 1.5,
+    defaultLang: 'mr',
+    ndvi: 0.57,
+    et0: 5.9,
+    rainfall: 26,
+    tempC: 30,
+    prevMoisturePct: 62,
+    windDirDeg: 260,
+    windSpeedKmh: 21,
+    humidityPct: 83,
+    symptom: 'Purple Blotch Spore Spots',
+    mandiName: 'Lasalgaon APMC',
+    mandiPricePerQuintal: 2650,
+    sprayCostPerAcre: 540,
+    expectedProtectedQuintals: 3.1,
+  },
+  {
+    id: 'thanjavur-rice',
+    name: 'Thanjavur Delta Paddy',
+    farmerName: 'Muruganandam S',
+    region: 'Orathanadu, Thanjavur (Tamil Nadu)',
+    lat: 10.6251,
+    lon: 79.2543,
+    crop: 'Kuruvai Paddy',
+    areaAcres: 2.0,
+    defaultLang: 'ta',
+    ndvi: 0.72,
+    et0: 4.9,
+    rainfall: 12,
+    tempC: 31,
+    prevMoisturePct: 54,
+    windDirDeg: 135,
+    windSpeedKmh: 15,
+    humidityPct: 81,
+    symptom: 'Brown Spot Fungal Traces',
+    mandiName: 'Thanjavur Regulated Market',
+    mandiPricePerQuintal: 2290,
+    sprayCostPerAcre: 450,
+    expectedProtectedQuintals: 2.4,
+  },
+  {
+    id: 'sehore-wheat',
+    name: 'Sehore Malwa Wheat Plot',
+    farmerName: 'Mahesh Verma',
+    region: 'Ashta, Sehore (Madhya Pradesh)',
+    lat: 23.0218,
+    lon: 76.7204,
+    crop: 'Sharbati Wheat',
+    areaAcres: 2.4,
+    defaultLang: 'hi',
+    ndvi: 0.65,
+    et0: 4.2,
+    rainfall: 2,
+    tempC: 25,
+    prevMoisturePct: 48,
+    windDirDeg: 290,
+    windSpeedKmh: 18,
+    humidityPct: 76,
+    symptom: 'Yellow Rust Pustules',
+    mandiName: 'Sehore Mandi',
+    mandiPricePerQuintal: 2950,
+    sprayCostPerAcre: 480,
+    expectedProtectedQuintals: 2.2,
+  },
+]
+
+// Neighbouring smallholder farms relative to the source farm (in km)
+export const CLUSTER_FARMS = [
+  { id: 'F-01', name: 'Source Farm (Reporter)', dx: 0, dy: 0, cropMatch: true, labelDy: -10 },
+  { id: 'F-02', name: 'Lakshmi Plot (0.8 km NE)', dx: 0.55, dy: 0.65, cropMatch: true, labelDy: -8 },
+  { id: 'F-03', name: 'Prakash Holding (1.4 km ENE)', dx: 1.35, dy: 0.45, cropMatch: true, labelDy: 12 },
+  { id: 'F-04', name: 'Shankar Acreage (1.9 km E)', dx: 1.95, dy: -0.15, cropMatch: true, labelDy: 12 },
+  { id: 'F-05', name: 'Kavitha Farm (1.5 km SE)', dx: 1.15, dy: -1.05, cropMatch: true, labelDy: 12 },
+  { id: 'F-06', name: 'Devappa Field (2.4 km NE)', dx: 1.85, dy: 1.65, cropMatch: true, labelDy: -6 },
+  { id: 'F-07', name: 'Meena Plot (1.6 km NW)', dx: -1.2, dy: 1.05, cropMatch: false, labelDy: -6 },
+  { id: 'F-08', name: 'Raju Holding (2.2 km W)', dx: -2.1, dy: -0.35, cropMatch: true, labelDy: 12 },
+  { id: 'F-09', name: 'Anita Farm (1.7 km S)', dx: -0.2, dy: -1.65, cropMatch: true, labelDy: 12 },
+  { id: 'F-10', name: 'Gopal Cluster (2.6 km N)', dx: 0.25, dy: 2.55, cropMatch: true, labelDy: -6 },
+]
+
+export const LANGUAGES = [
+  { code: 'kn', label: 'ಕನ್ನಡ (Kannada)', speechLang: 'kn-IN' },
+  { code: 'hi', label: 'हिन्दी (Hindi)', speechLang: 'hi-IN' },
+  { code: 'mr', label: 'मराठी (Marathi)', speechLang: 'mr-IN' },
+  { code: 'ta', label: 'தமிழ் (Tamil)', speechLang: 'ta-IN' },
+]
